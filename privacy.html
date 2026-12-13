@@ -4,14 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy · Steepy</title>
-  <meta name="description" content="How Steepy handles your recordings, transcripts, and answers. Steepy keeps your journal on your iPhone and doesn't collect data.">
+  <meta name="description" content="How Steepy handles your recordings, transcripts, and answers. Steepy keeps your journal on your iPhone by default.">
   <meta name="theme-color" content="#F7F0E4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/apple-touch-icon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@300..700&family=Shantell+Sans:wght@300..500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,22 +28,22 @@
   <main id="main" class="doc">
     <div class="narrow">
       <h1>Privacy policy</h1>
-      <p class="note">Last updated: December 1, 2026</p>
+      <p class="note">Last updated December 13, 2026</p>
 
       <div class="callout">
-        <p><strong>The short version.</strong> Steepy keeps your journal on your iPhone. Steepy has no account and no server, and it doesn't use analytics or advertising. The developer of Steepy can't see your recordings, transcripts, questions, or answers.</p>
+        <p><strong>The short version.</strong> Steepy keeps your journal on your iPhone. You don’t need an account. Your iPhone writes your questions by default. If you turn on <a href="#cloud">cloud questions</a>, Steepy shares new evening notes as text to generate questions.</p>
         <p style="margin:0">This policy covers the Steepy app for iPhone and Apple Watch, and this website. "We" means the developer of Steepy. You can reach us at <a href="mailto:privacy@steepy.ca">privacy@steepy.ca</a>.</p>
       </div>
 
       <h2>What Steepy stores on your iPhone</h2>
-      <p>When you use Steepy, the app creates and stores the following on your iPhone. None of it leaves your devices through Steepy.</p>
+      <p>When you use Steepy, the app creates and stores the following on your iPhone.</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th scope="col">Data</th><th scope="col">Where it comes from</th><th scope="col">Where it's stored</th></tr></thead>
           <tbody>
             <tr><td>Voice recordings</td><td>Your night notes and spoken morning answers, recorded with the microphone</td><td>Audio files in Steepy's app storage on your iPhone</td></tr>
             <tr><td>Transcripts and typed notes</td><td>Your recordings, transcribed on your iPhone, and anything you type</td><td>Steepy's journal database on your iPhone</td></tr>
-            <tr><td>Summaries and questions</td><td>Written on your iPhone from your transcripts</td><td>Steepy's journal database on your iPhone</td></tr>
+            <tr><td>Summaries and questions</td><td>Based on your transcripts and typed notes</td><td>Steepy's journal database on your iPhone</td></tr>
             <tr><td>Your answers</td><td>What you say or type in the morning</td><td>Steepy's journal database on your iPhone</td></tr>
             <tr><td>People you mention</td><td>Names and relationships, like "Maya (sister)", that Steepy picks out of your notes on your iPhone</td><td>Steepy's journal database on your iPhone</td></tr>
             <tr><td>Settings and progress</td><td>Your bedtime and wake-up time, question tone, chosen tea, reminder choices, achievements</td><td>Steepy's settings on your iPhone</td></tr>
@@ -58,10 +55,15 @@
       <h3>Speech recognition</h3>
       <p>Steepy asks for permission to use speech recognition. It turns your recordings into text with Apple's speech recognition on your iPhone. Your audio never leaves your device for transcription. If your iPhone can't transcribe your language on the device, Steepy keeps the recording without a transcript instead of sending it to a server.</p>
       <h3>Questions and summaries</h3>
-      <p>On iPhones that support Apple Intelligence, Steepy uses Apple's on-device language model to write your summary and morning questions. On other iPhones, Steepy picks questions from a set built into the app. In both cases, the work happens on your iPhone.</p>
+      <p>When Apple Intelligence is available, Steepy can use Apple’s on-device model to write summaries and morning questions. When the model is unavailable, Steepy can use questions built into the app.</p>
+
+      <h3 id="cloud">Optional cloud questions</h3>
+      <p>Cloud questions are off by default. Turning them on requires an access code and your permission. If you turn it on, Steepy sends new evening transcripts and typed notes, including transcribed Watch notes, through Cloudflare to OpenAI to write questions. Steepy excludes audio, earlier nights and morning answers from these requests.</p>
+      <p>OpenAI may keep request and response text in abuse monitoring logs for up to 30 days by default. See <a href="https://developers.openai.com/api/docs/guides/your-data/">OpenAI’s data controls</a> for details and exceptions.</p>
+      <p>To stop sharing new notes, open Steepy’s <strong>Settings</strong> and tap <strong>Turn off cloud questions</strong>. This doesn’t remove text already sent.</p>
 
       <h2>Microphone</h2>
-      <p>Steepy asks for microphone access to record your night notes and spoken answers. Steepy records only while you're recording. If you turn off microphone access, you can still type notes and answers.</p>
+      <p>Steepy asks for microphone access to record your night notes and spoken answers. If you turn off microphone access, you can still type notes and answers.</p>
 
       <h2>Apple Watch</h2>
       <p>When you record on Apple Watch, the Watch app stores the recording until it reaches your paired iPhone, then deletes its copy. The recording travels directly between your devices with Apple's Watch Connectivity.</p>
@@ -73,21 +75,21 @@
       <p>Steepy doesn't sync your journal between devices or to any cloud service that we run. If you back up your iPhone with iCloud Backup or to a computer, Apple's backup includes Steepy's data, the same as other apps. Apple's privacy policy covers those backups.</p>
 
       <h2>What we collect</h2>
-      <p>We don't collect any data from the app. Steepy has no analytics, advertising, crash-reporting, or tracking code, and it doesn't make network requests of its own. Steepy doesn't use HealthKit, your contacts, or your location.</p>
+      <p>Steepy has no analytics, advertising, crash-reporting, or tracking code. Steepy doesn't use HealthKit, your contacts, or your location.</p>
       <p>If you share crash reports or app analytics with developers in your iPhone's settings, Apple may share crash and usage data with us through App Store Connect. That data doesn't include your journal.</p>
       <p>If you email us, we receive your email address and whatever you write. We use it only to reply to you, and we delete it one year after our last message to you.</p>
 
       <h2>This website</h2>
-      <p>This website doesn't use cookies or analytics. It loads its fonts from Google Fonts, so your browser sends a request to Google when you open a page. Google's privacy policy covers that request. GitHub Pages hosts this website, and GitHub may log your IP address when you visit. GitHub's privacy statement covers those logs.</p>
+      <p>This website doesn't use cookies or analytics. Fonts are hosted with the site. GitHub Pages hosts this website, and GitHub may log your IP address when you visit. GitHub's privacy statement covers those logs.</p>
 
-      <h2>Delete your data</h2>
-      <p>To delete one entry, swipe left on it in your journal and tap <strong>Delete</strong>. To delete one night note, tap its trash button on the Night screen. To delete everything, delete Steepy from your iPhone and Apple Watch. If you want to keep a copy first, open <strong>Settings</strong> and tap <strong>Export journal</strong>. Deleting the app removes its data from your devices, but older iPhone backups can still contain it until those backups expire or you delete them.</p>
+      <h2 id="delete">Delete your data</h2>
+      <p>To delete one entry, swipe left on it in your journal and tap <strong>Delete</strong>. On the Night screen, tap the three dots beside a note and choose <strong>Delete note</strong> or <strong>Delete recording</strong>. To delete everything, delete Steepy from your iPhone and Apple Watch. If you want to keep a copy first, open <strong>Settings</strong> and tap <strong>Export journal</strong>. Deleting the app removes its data from your devices, but older iPhone backups can still contain it until those backups expire or you delete them.</p>
 
       <h2>Children</h2>
-      <p>Steepy isn't directed at children under 13, and we don't knowingly collect data from anyone.</p>
+      <p>Steepy isn't directed at children under 13, and we don't knowingly collect data from children under 13.</p>
 
       <h2>Changes to this policy</h2>
-      <p>If Steepy starts handling data differently, we update this page and change the date at the top before the new version of the app ships.</p>
+      <p>When we change how Steepy handles your data, we update this page and the date at the top.</p>
 
       <h2>Contact</h2>
       <p>If you have a question about privacy, email <a href="mailto:privacy@steepy.ca">privacy@steepy.ca</a>.</p>

@@ -1,179 +1,230 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Steepy: talk before bed, reflect in the morning</title>
-  <meta name="description" content="Steepy is a voice journal for iPhone and Apple Watch. Ramble before bed, and wake up to a few questions about what you said. Everything stays on your iPhone.">
-  <meta name="theme-color" content="#F7F0E4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Steepy is a voice journal for iPhone and Apple Watch. Ramble before bed, and wake up to a few questions about what you said.">
+  <meta name="theme-color" content="#211d28">
   <meta property="og:title" content="Steepy">
   <meta property="og:description" content="Talk before bed. Reflect in the morning.">
   <meta property="og:url" content="https://steepy.ca/">
   <meta property="og:image" content="https://steepy.ca/assets/icon-classic.png">
   <link rel="icon" href="assets/apple-touch-icon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@300..700&family=Shantell+Sans:wght@300..500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+  <script defer src="teas.js"></script>
+  <script defer src="note.js"></script>
+  <script defer src="faq.js"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/apple-touch-icon.png" alt="" width="36" height="36">Steepy</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="#how">How it works</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#teas">Teas</a>
-        <a href="support.html">Support</a>
-      </nav>
-    </div>
-  </header>
-
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
-        <div>
-          <p class="eyebrow">A voice journal for iPhone and Apple Watch</p>
-          <h1 id="hero-title">Talk before bed. Reflect in the morning.</h1>
-          <p class="lede">Ramble about your day for a minute or ten. Overnight, Steepy turns it into a few questions worth answering with your first cup.</p>
-          <div class="hero-actions">
-            <!-- TODO: Replace with Apple's official "Download on the App Store" badge and the real App Store link after approval. -->
-            <a class="button" href="#">Coming soon to the App Store</a>
-            <span class="note">Free. Requires iOS 26.</span>
+    <div class="story">
+      <div class="scene" aria-hidden="true">
+        <img src="assets/bedtime.webp" alt="" fetchpriority="high">
+        <div class="lamplight"></div>
+        <div class="twilight"></div>
+        <div class="mist"></div>
+        <div class="daybreak"></div>
+        <div class="sunlight"></div>
+      </div>
+      <header>
+        <span class="wordmark">Steepy</span>
+        <nav aria-label="Main">
+          <a href="#note">Read a night note ↓</a>
+          <a href="#how">How it works</a>
+          <a href="#teas">Teas</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </header>
+      <div class="intro">
+        <h1>Talk before bed.<br>Reflect in the<br>morning.</h1>
+        <p>A voice journal for iPhone and Apple Watch.</p>
+      </div>
+      <section id="note" aria-label="An example night note">
+        <time datetime="23:48">11:48 pm · Last night</time>
+        <blockquote>“We went shopping for a bit. I got some nice jeans and actually got her Christmas present too. Then we went for pizza.”</blockquote>
+        <div class="player" hidden>
+          <button type="button" aria-label="Play silent night note">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+              <path class="play" d="M6 3L21 12 6 21Z"/>
+              <path class="pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/>
+              <path class="replay" fill="none" stroke="currentColor" stroke-width="2" d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/>
+            </svg>
+          </button>
+          <div class="track">
+            <input type="range" min="0" max="10" step="0.1" value="0" aria-label="Night note position">
+            <svg aria-hidden="true" viewBox="0 0 320 40" class="wave">
+              <path d="M2 19v2"/>
+              <path d="M7 18v4"/>
+              <path d="M12 14v12"/>
+              <path d="M17 19v2"/>
+              <path d="M22 14v12"/>
+              <path d="M27 18v4"/>
+              <path d="M32 19v2"/>
+              <path d="M37 6v28"/>
+              <path d="M42 5v30"/>
+              <path d="M47 19v2"/>
+              <path d="M52 17v6"/>
+              <path d="M57 9v22"/>
+              <path d="M62 18v4"/>
+              <path d="M67 9v22"/>
+              <path d="M72 14v12"/>
+              <path d="M77 19v2"/>
+              <path d="M82 15v10"/>
+              <path d="M87 15v10"/>
+              <path d="M92 19v2"/>
+              <path d="M97 19v2"/>
+              <path d="M102 18v4"/>
+              <path d="M107 18v4"/>
+              <path d="M112 11v18"/>
+              <path d="M117 10v20"/>
+              <path d="M122 18v4"/>
+              <path d="M127 16v8"/>
+              <path d="M132 7v26"/>
+              <path d="M137 16v8"/>
+              <path d="M142 8v24"/>
+              <path d="M147 15v10"/>
+              <path d="M152 18v4"/>
+              <path d="M157 10v20"/>
+              <path d="M162 7v26"/>
+              <path d="M167 18v4"/>
+              <path d="M172 18v4"/>
+              <path d="M177 17v6"/>
+              <path d="M182 19v2"/>
+              <path d="M187 19v2"/>
+              <path d="M192 17v6"/>
+              <path d="M197 19v2"/>
+              <path d="M202 16v8"/>
+              <path d="M207 10v20"/>
+              <path d="M212 16v8"/>
+              <path d="M217 12v16"/>
+              <path d="M222 17v6"/>
+              <path d="M227 17v6"/>
+              <path d="M232 8v24"/>
+              <path d="M237 3v34"/>
+              <path d="M242 16v8"/>
+              <path d="M247 18v4"/>
+              <path d="M252 12v16"/>
+              <path d="M257 16v8"/>
+              <path d="M262 13v14"/>
+              <path d="M267 15v10"/>
+              <path d="M272 19v2"/>
+              <path d="M277 18v4"/>
+              <path d="M282 17v6"/>
+              <path d="M287 18v4"/>
+              <path d="M292 16v8"/>
+              <path d="M297 18v4"/>
+              <path d="M302 16v8"/>
+              <path d="M307 10v20"/>
+              <path d="M312 5v30"/>
+              <path d="M317 16v8"/>
+            </svg>
           </div>
+          <span class="counter" aria-hidden="true">0:10</span>
         </div>
+        <a href="#morning">See what Steepy asked ↓</a>
+      </section>
+      <section id="morning" aria-label="Steepy’s question">
+        <time datetime="07:30">7:30 am · This morning</time>
+        <h2>How’d you manage to get her Christmas present with her right there?</h2>
+      </section>
+    </div>
 
-        <div class="pair" aria-label="An example evening and morning in Steepy">
-          <figure class="card night" style="margin:0">
-            <img src="assets/icon-classic-dark.png" alt="" width="112" height="112">
-            <span class="label">11:48 pm · your voice note</span>
-            <p class="yours">"Long day. Finally opened the old side project again and honestly it felt good. Also tried that new coffee place on Fifth…"</p>
-            <div class="waveform" aria-hidden="true">
-              <span style="height:30%"></span><span style="height:70%"></span><span style="height:45%"></span><span style="height:90%"></span><span style="height:55%"></span><span style="height:80%"></span><span style="height:35%"></span><span style="height:65%"></span><span style="height:40%"></span><span style="height:75%"></span><span style="height:50%"></span><span style="height:25%"></span>
-            </div>
-          </figure>
-          <figure class="card morning" style="margin:0">
-            <img src="assets/icon-classic.png" alt="" width="112" height="112">
-            <span class="label">7:30 am · Good morning</span>
-            <span class="chip">Friendly</span>
-            <p class="question">You sounded excited about building again. What set that off yesterday?</p>
-          </figure>
-        </div>
+    <section id="how" class="wrap spread">
+      <h2>How it works</h2>
+      <div>
+        <p>Before bed, tap record on your iPhone or Apple Watch and talk through your day. If someone’s asleep next to you, type a note instead.</p>
+        <p>In the morning, Steepy has a few questions about what you said. Pick one that catches your eye. You can answer out loud, type, or save it for later.</p>
+        <p>Under Question style in Settings, choose Friendly, Observant, Direct or Brief.</p>
       </div>
     </section>
 
-    <section id="how" class="band" aria-labelledby="how-title">
+    <section id="teas" aria-labelledby="tea-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="how-title">How it works</h2>
-          <p>Two short moments a day. No blank page, no streak guilt.</p>
-        </div>
-        <ol class="steps">
-          <li>
-            <h3>Record at night</h3>
-            <p>Tap once and talk, on your iPhone or your Apple Watch. Say whatever's on your mind. You can also type a note instead.</p>
-          </li>
-          <li>
-            <h3>Let it steep</h3>
-            <p>Your iPhone transcribes the recording and writes a short summary and a few questions about what you said.</p>
-          </li>
-          <li>
-            <h3>Answer in the morning</h3>
-            <p>A quiet notification arrives at your wake-up time. Answer out loud or in a few lines, then get on with your day.</p>
-          </li>
-        </ol>
+        <h2 id="tea-title">Pick a tea</h2>
+        <p>Each tea comes with its own colors and app icon. Try a few here.</p>
+        <fieldset>
+          <legend>Choose a tea</legend>
+          <button type="button" hidden aria-label="Previous tea">‹</button>
+          <div class="cups">
+            <label>
+              <input type="radio" name="tea" value="classic" checked aria-label="Classic Steepy">
+              <img src="assets/icon-classic.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+            <label>
+              <input type="radio" name="tea" value="chamomile" aria-label="Chamomile">
+              <img src="assets/icon-chamomile.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+            <label>
+              <input type="radio" name="tea" value="mint" aria-label="Mint Tea">
+              <img src="assets/icon-mint.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+            <label>
+              <input type="radio" name="tea" value="masalaChai" aria-label="Masala Chai">
+              <img src="assets/icon-masalaChai.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+            <label>
+              <input type="radio" name="tea" value="earlGrey" aria-label="Earl Grey">
+              <img src="assets/icon-earlGrey.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+            <label>
+              <input type="radio" name="tea" value="matcha" aria-label="Matcha">
+              <img src="assets/icon-matcha.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+            <label>
+              <input type="radio" name="tea" value="rooibos" aria-label="Rooibos">
+              <img src="assets/icon-rooibos.png" alt="" width="240" height="240" loading="lazy">
+            </label>
+          </div>
+          <button type="button" hidden aria-label="Next tea">›</button>
+          <div class="tasting" aria-live="polite">
+            <p data-tea="classic"><strong>Classic Steepy</strong> Warm and steady. Happy to hear about any kind of day.</p>
+            <p data-tea="chamomile"><strong>Chamomile</strong> Soft-spoken and calm. Good company late at night.</p>
+            <p data-tea="mint"><strong>Mint Tea</strong> Cool and clear-headed. Good when your thoughts feel tangled.</p>
+            <p data-tea="masalaChai"><strong>Masala Chai</strong> Warm, spiced, and chatty. Always asks about your people.</p>
+            <p data-tea="earlGrey"><strong>Earl Grey</strong> A little formal, soft underneath. Takes mornings seriously.</p>
+            <p data-tea="matcha"><strong>Matcha</strong> Calm and focused. Likes a slow, tidy start to the day.</p>
+            <p data-tea="rooibos"><strong>Rooibos</strong> Earthy and caffeine-free. Loves looking back at old pages.</p>
+          </div>
+        </fieldset>
       </div>
     </section>
 
-    <section aria-labelledby="tone-title">
-      <div class="wrap split">
-        <div>
-          <h2 id="tone-title">Questions in the tone you like</h2>
-          <p class="lede">Pick how your morning questions sound. Change it any time in Settings.</p>
-        </div>
-        <ul class="facts">
-          <li><strong>Friendly.</strong> Casual, like a friend texting in the morning.</li>
-          <li><strong>Observant.</strong> Notices small details, like a change in your routine.</li>
-          <li><strong>Direct.</strong> Points out when what you said doesn't add up.</li>
-          <li><strong>Brief.</strong> Short questions, nothing extra.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="privacy" class="band" aria-labelledby="privacy-title">
-      <div class="wrap split">
-        <div>
-          <h2 id="privacy-title">Your journal stays on your iPhone</h2>
-          <p class="lede">Steepy has no account, no server, and no analytics. We can't read your journal because it never reaches us.</p>
-          <p><a href="privacy.html">Read the privacy policy</a></p>
-        </div>
-        <ul class="facts">
-          <li>Your iPhone transcribes recordings with Apple's on-device speech recognition.</li>
-          <li>Apple's on-device model writes your questions, on iPhones that support Apple Intelligence. Other iPhones use a built-in set of questions.</li>
-          <li>Recordings, transcripts, and answers live in Steepy's storage on your iPhone.</li>
-          <li>Apple Watch recordings go straight to your paired iPhone.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="teas" aria-labelledby="teas-title">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 id="teas-title">Pick a tea to keep you company</h2>
-          <p>Each tea brings its own colors, app icon, and personality. Keep journaling to unlock more, and watch your favorite cup pick up a patina over time.</p>
-        </div>
-        <ul class="shelf">
-          <li><img src="assets/icon-classic.png" alt="" width="240" height="240" loading="lazy"><h3>Classic Steepy</h3><p>Warm and steady. Happy to hear about any kind of day.</p></li>
-          <li><img src="assets/icon-chamomile.png" alt="" width="240" height="240" loading="lazy"><h3>Chamomile</h3><p>Soft-spoken and calm. Good company late at night.</p></li>
-          <li><img src="assets/icon-mint.png" alt="" width="240" height="240" loading="lazy"><h3>Mint Tea</h3><p>Cool and clear-headed. Good when your thoughts feel tangled.</p></li>
-          <li><img src="assets/icon-masalaChai.png" alt="" width="240" height="240" loading="lazy"><h3>Masala Chai</h3><p>Warm, spiced, and chatty. Always asks about your people.</p></li>
-          <li><img src="assets/icon-earlGrey.png" alt="" width="240" height="240" loading="lazy"><h3>Earl Grey</h3><p>A little formal, soft underneath. Takes mornings seriously.</p></li>
-          <li><img src="assets/icon-matcha.png" alt="" width="240" height="240" loading="lazy"><h3>Matcha</h3><p>Calm and focused. Likes a slow, tidy start to the day.</p></li>
-          <li><img src="assets/icon-rooibos.png" alt="" width="240" height="240" loading="lazy"><h3>Rooibos</h3><p>Earthy and caffeine-free. Loves looking back at old pages.</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="faq-title">
-      <div class="narrow faq">
-        <h2 id="faq-title">Questions</h2>
-        <details>
-          <summary>Does Steepy need an internet connection?</summary>
-          <p>No. Recording, transcription, and question writing all happen on your iPhone. The App Store needs a connection to download the app.</p>
+    <section class="wrap spread" id="privacy">
+      <h2>Good to know</h2>
+      <div>
+        <details name="faq">
+          <summary>Where does my journal go?</summary>
+          <p>Your journal lives on your iPhone. Recordings from your Watch go to your paired iPhone. Your iPhone writes your questions unless you turn on cloud questions. <a href="privacy.html">Read the privacy policy</a>.</p>
         </details>
-        <details>
+        <details name="faq">
+          <summary>Does Steepy need an internet connection?</summary>
+          <p>You can record and journal offline. Your iPhone transcribes your notes and prepares questions locally by default. Cloud questions need an internet connection.</p>
+        </details>
+        <details name="faq">
           <summary>Which devices does Steepy work on?</summary>
           <p>Steepy runs on iPhone with iOS 26 or later. The Apple Watch app needs watchOS 26 or later and a paired iPhone.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>What happens if I skip a night?</summary>
           <p>Nothing bad. Record again whenever you're ready. Streaks count one rest day a week.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Does Steepy back up or sync my journal?</summary>
-          <p>Steepy doesn't sync between devices yet. Your journal is part of your iPhone's own backup, if you have iCloud Backup or computer backups turned on. To keep a copy you control, open Steepy's settings and tap <strong>Export journal</strong>.</p>
-        </details>
-        <details>
-          <summary>How much does Steepy cost?</summary>
-          <p>Steepy is free, with no ads and no in-app purchases.</p>
+          <p>Your iPhone backup includes your journal. Steepy doesn’t sync across devices. To save a separate copy, tap <strong>Export journal</strong> in Settings.</p>
         </details>
       </div>
     </section>
-
-    <section class="closing" aria-labelledby="closing-title">
-      <div class="narrow">
-        <img src="assets/icon-classic.png" alt="" width="120" height="120">
-        <h2 id="closing-title">Put the kettle on tonight</h2>
-        <p class="lede">One voice note before bed. A few good questions in the morning.</p>
-        <p><a class="button" href="#">Coming soon to the App Store</a></p>
-      </div>
-    </section>
+    <div class="closing">
+      <img src="assets/icon-classic-dark.png" width="160" height="160" loading="lazy" alt="">
+      <h2>Steepy</h2>
+      <p>Coming soon to the App Store</p>
+      <a href="#top">Back to bedtime ↑</a>
+    </div>
   </main>
-
   <footer class="site-footer">
     <div class="wrap">
       <span>© 2026 Steepy.</span>
