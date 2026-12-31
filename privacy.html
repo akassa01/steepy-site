@@ -28,10 +28,10 @@
   <main id="main" class="doc">
     <div class="narrow">
       <h1>Privacy policy</h1>
-      <p class="note">Last updated December 13, 2026</p>
+      <p class="note">Last updated December 31, 2026</p>
 
       <div class="callout">
-        <p><strong>The short version.</strong> Steepy keeps your journal on your iPhone. You don’t need an account. Your iPhone writes your questions by default. If you turn on <a href="#cloud">cloud questions</a>, Steepy shares new evening notes as text to generate questions.</p>
+        <p><strong>The short version.</strong> Steepy keeps your journal on your iPhone. You don’t need an account. Steepy asks whether it can send the text of each night's notes to OpenAI to write your questions. If you don't allow <a href="#cloud">cloud questions</a>, your iPhone writes them.</p>
         <p style="margin:0">This policy covers the Steepy app for iPhone and Apple Watch, and this website. "We" means the developer of Steepy. You can reach us at <a href="mailto:privacy@steepy.ca">privacy@steepy.ca</a>.</p>
       </div>
 
@@ -58,9 +58,11 @@
       <p>When Apple Intelligence is available, Steepy can use Apple’s on-device model to write summaries and morning questions. When the model is unavailable, Steepy can use questions built into the app.</p>
 
       <h3 id="cloud">Optional cloud questions</h3>
-      <p>Cloud questions are off by default. Turning them on requires an access code and your permission. If you turn it on, Steepy sends new evening transcripts and typed notes, including transcribed Watch notes, through Cloudflare to OpenAI to write questions. Steepy excludes audio, earlier nights and morning answers from these requests.</p>
+      <p>Cloud questions are off until you allow them. If you do, Steepy sends the text of each night's notes to OpenAI, which writes your questions, a title, and a summary. That text includes what you type and the transcripts of what you record, including on Apple Watch. It also includes notes from the current night that you added before you allowed cloud questions. Steepy doesn't send your audio, your morning answers, or older nights.</p>
+      <p>The text passes through our server, which runs on Cloudflare. Our server doesn't save it.</p>
       <p>OpenAI may keep request and response text in abuse monitoring logs for up to 30 days by default. See <a href="https://developers.openai.com/api/docs/guides/your-data/">OpenAI’s data controls</a> for details and exceptions.</p>
-      <p>To stop sharing new notes, open Steepy’s <strong>Settings</strong> and tap <strong>Turn off cloud questions</strong>. This doesn’t remove text already sent.</p>
+      <p>To stop sharing new notes, open Steepy’s <strong>Settings</strong> and turn off <strong>Cloud questions</strong>. This doesn’t remove text already sent.</p>
+      <p>To check that requests come from a real copy of Steepy, the app creates a security key with Apple's App Attest. Our server stores the public part of that key, a signature counter, and the number of requests that day. It doesn't store them with your name or your notes, and it deletes them after 90 days without a request.</p>
 
       <h2>Microphone</h2>
       <p>Steepy asks for microphone access to record your night notes and spoken answers. If you turn off microphone access, you can still type notes and answers.</p>
@@ -76,6 +78,7 @@
 
       <h2>What we collect</h2>
       <p>Steepy has no analytics, advertising, crash-reporting, or tracking code. Steepy doesn't use HealthKit, your contacts, or your location.</p>
+      <p>If you allow <a href="#cloud">cloud questions</a>, OpenAI receives the text of your notes, and our server stores the security key details described in that section.</p>
       <p>If you share crash reports or app analytics with developers in your iPhone's settings, Apple may share crash and usage data with us through App Store Connect. That data doesn't include your journal.</p>
       <p>If you email us, we receive your email address and whatever you write. We use it only to reply to you, and we delete it one year after our last message to you.</p>
 
@@ -83,7 +86,7 @@
       <p>This website doesn't use cookies or analytics. Fonts are hosted with the site. GitHub Pages hosts this website, and GitHub may log your IP address when you visit. GitHub's privacy statement covers those logs.</p>
 
       <h2 id="delete">Delete your data</h2>
-      <p>To delete one entry, swipe left on it in your journal and tap <strong>Delete</strong>. On the Night screen, tap the three dots beside a note and choose <strong>Delete note</strong> or <strong>Delete recording</strong>. To delete everything, delete Steepy from your iPhone and Apple Watch. If you want to keep a copy first, open <strong>Settings</strong> and tap <strong>Export journal</strong>. Deleting the app removes its data from your devices, but older iPhone backups can still contain it until those backups expire or you delete them.</p>
+      <p>To delete one entry, swipe left on it in your journal and tap <strong>Delete</strong>. On the Night screen, tap the three dots beside a note and choose <strong>Delete note</strong> or <strong>Delete recording</strong>. To delete everything, delete Steepy from your iPhone and Apple Watch. If you want to keep a copy first, open <strong>Settings</strong> and tap <strong>Export journal</strong>. Deleting the app doesn't remove text already sent to OpenAI. It removes Steepy's data from your devices, but older iPhone backups can still contain it until those backups expire or you delete them.</p>
 
       <h2>Children</h2>
       <p>Steepy isn't directed at children under 13, and we don't knowingly collect data from children under 13.</p>
